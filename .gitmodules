@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/insightsurge/insightsurge.r-universe.dev
 	branch = HEAD
+[submodule "hovercraft"]
+	path = hovercraft
+	url = https://github.com/insightsurge/hovercraft
 [submodule "mascot"]
 	path = mascot
 	url = https://github.com/insightsurge/mascot
